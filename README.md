@@ -1,6 +1,6 @@
 > **Submission — Lab 5**  
 > Shreesh Shashidhar Athreya · PES1UG24CS441 · 5H  
-> Deliverables: cleaned `supplier_orders.py`, `issues.md`, `reflection.md`, and the before/after reports (`*_report.txt` = before; `*_after_*.txt` and `bandit_final.txt` = after).  
+> Deliverables: cleaned `supplier_orders.py`, `issues.md`, `reflection.md`; reports before (`*_report.txt`) and after (`pylint_final.txt` 10.00/10, `bandit_final.txt` 0 issues, `flake8_final.txt` empty = no issues; intermediate runs in `*_after_*.txt`).  
 
 # Lab 5: Static Code Analysis — Supplier Purchase Order Tracker
 
