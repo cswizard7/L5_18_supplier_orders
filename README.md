@@ -1,3 +1,7 @@
+> **Submission — Lab 5**  
+> Shreesh Shashidhar Athreya · PES1UG24CS441 · 5H  
+> Deliverables: cleaned `supplier_orders.py`, `issues.md`, `reflection.md`, and the before/after reports (`*_report.txt` = before; `*_after_*.txt` and `bandit_final.txt` = after).  
+
 # Lab 5: Static Code Analysis — Supplier Purchase Order Tracker
 
 **Your file:** `supplier_orders.py`
